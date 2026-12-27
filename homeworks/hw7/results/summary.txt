@@ -1,0 +1,44 @@
+FINITE-HORIZON LQT: OFFICIAL PROBLEM MODEL
+Reference vector = [1; 0]*cos(2*t)
+T=5.000000 s; dt=0.001000 s; assumed x0=[3.600000; 2.700000]
+A = [-1 2;-2 0]
+B = [0;1]
+C = [1 0]
+Q = [10 0;0 1]
+R = 1
+P = [0 0;0 0]
+rank([B A*B]) = 2; rank([C; C*A]) = 2
+S(0) = [3.172865275 0.7666343656;0.7666343656 2.016565075]
+K(0) = [0.7666343656 2.016565075]
+h(0) = [3.923189886;1.448429591]
+eta(0) = 4.5088431948
+S(T) = [0 0;0 0]
+K(T) = [0 0]
+h(T) = [0;0]
+eta(T) = 0.0000000000
+h_approx(0) = [3.923742212;1.447754633]; eta_approx(0) = 4.9249768537
+Eigenvalues of A: [-0.5+1.936491673i -0.5-1.936491673i]
+Eigenvalues of A-B*K(0): [-1.508282537+2.296718876i -1.508282537-2.296718876i]
+Initial states: exact=[3.6 2.7], approx=[3.6 2.7]
+Final states: exact=[-0.6497496023 0.02818873471], approx=[-0.4512304444 0.2005906555]
+Initial control: exact=-6.7561798265, approx=-6.7568547841
+Final control: exact=0.0000000000, approx=-0.0585753447
+J optimal (no 1/2) = 43.673664838306
+J approximate = 43.917256571619
+J/2 optimal = 21.836832419153
+J/2 approximate = 21.958628285809
+J optimal reconstructed from V(0,x0) = 43.673664838876
+Value identity absolute residual = 5.693e-10
+Cost increase (approx-opt) = 0.243591733312 (0.55775428 percent)
+Cost gap by completion of squares = 0.243591759152
+Gap identity residual = 2.584e-08
+Euler vs ode45 max coefficient errors: S=2.740e-03, K=2.068e-03, h=4.109e-03, eta=2.205e-02
+Symmetry error max |S12-S21| = 0.000e+00
+Metrics (full results in CSV):
+                <strong>Method</strong>                   <strong>J</strong>       <strong>Jhalf</strong>     <strong>Jtrapz</strong>    <strong>StateCost</strong>    <strong>ControlCost</strong>    <strong>TerminalCost</strong>    <strong>RMSE_y</strong>     <strong>MaxAbsOutputError</strong>    <strong>MaxAbsU</strong>      <strong>x1_T</strong>        <strong>x2_T</strong>  
+    <strong>_______________________________</strong>    <strong>______</strong>    <strong>______</strong>    <strong>______</strong>    <strong>_________</strong>    <strong>___________</strong>    <strong>____________</strong>    <strong>_______</strong>    <strong>_________________</strong>    <strong>_______</strong>    <strong>________</strong>    <strong>________</strong>
+
+    {'Finite-horizon optimal'     }    43.674    21.837    43.674     36.668        7.0061            0          0.79359         2.6674          6.7562     -0.64975    0.028189
+    {'Constant K(0) approximation'}    43.917    21.959    43.917     37.039        6.8782            0          0.79968         2.6674          6.7569     -0.45123     0.20059
+
+
